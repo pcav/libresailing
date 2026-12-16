@@ -27,7 +27,7 @@
 
 ### Scope of work
 
-* Yanmar [3YM30AE engine](assets/photo/yanmar.jpg), installed on April 2024; current hours 280, presumed hours upon arrival in Okinawa approximately 310. [Last service](assets/pdf/250hoursmaintenancecertificate.pdf)
+* Yanmar [3YM30AE engine](assets/photo/yanmar.jpg), installed on April 2024; current hours 280, presumed hours upon arrival in Okinawa approximately 310. [Last service](assets/photo/250hoursmaintenancecertificate.jpg)
 * official Yanmar database record must be updated by the engineer in order to maintain the guarantee
 * the engine is running smoothly, nothing to be signaled; I will appreciate a general check anyway
 
@@ -35,7 +35,7 @@
 
 ### Scope of work
 
-* I'd like to add a stainless steel arch (yellow line in [photo](assets/photo/bimini-currrent.jpg))) to my bimini current arch, bent according to the current one 
+* I'd like to add a stainless steel arch (yellow line in [photo](assets/photo/bimini-currrent.jpg)) to my bimini current arch, bent according to the current one 
   * approximate dimensions: width 220 cm h 65 cm
   * this is an [example](assets/photo/bimini-final.jpg) of the desired result
   * I can remove the current arch to be used as a template, if useful
@@ -54,7 +54,7 @@
 
 * the bimini should be reinforced (some of the stitches are loose) and a zipped pocket should be added to host the arch; this is the desired result: [photo](assets/photo/bimini-final.jpg)
 * some stitching is loose also on the sprayhood ([photo](assets/photo/sprayhood.jpg)) and should be reinforced
-* the lazy bag should be redone, length 325 heigth 50 ([photo](assets/photo/lazy-bag.jpg))
+* the [lazy bag](assets/photo/lazy-bag.jpg) should be redone, length 325 heigth 50 cm
 
 ## Woodwork and painting
 
@@ -62,5 +62,5 @@
 
 * in limited areas especially where the sun is hitting, the varnish (bicomponent) is degraded ([photo](assets/photo/varnish.jpg)) and it should be redone. I can measure he total extent of the damaged parts and provide more photos for each of the affected parts if useful
 * the flooring plywood is partly delaminated ([photo](assets/photo/plywood.jpg)), it should glued back
-* the teak slats ([starboard](assets/photo/slats-s.jpg), [portboard](assets/photo/slats-p.jpg)) in the cockpit are worn out, and should be replaced. I know teak is difficult to find and unreasonably expensive, I have replaced a broken one with iroko, and the result is satisfying to me. Sizes: all 46x11.5 mm; n=6 of 1995, 6 of 695, 6 of 857, 6 of 440 mm
+* the teak slats ( [starboard](assets/photo/slats-s.jpg) , [portboard](assets/photo/slats-p.jpg) ) in the cockpit are worn out, and should be replaced. I know teak is difficult to find and unreasonably expensive, I have replaced a broken one with iroko, and the result is satisfying to me. Sizes: all 46x11.5 mm; n=6 of 1995, 6 of 695, 6 of 857, 6 of 440 mm
 * the [toilet seat](assets/photo/toilet.jpg) is chipping off. I'd like to have it redone from hardwood, if not too expensive (thickness 20 mm, 33x33 cm)
