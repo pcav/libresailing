@@ -2,19 +2,18 @@
 
 *Paolo Cavallini*
 
-photographs, approximate dimensions, product names, manufacturers and model numbers of the equipment or materials 
+**Please note**: faccio solo quelli che convengono only those     techniacl solutions and will fit in my budget.
 
 ## Haul-out and antifouling
 
 ### Scope of work
 
-* **antifouling**: it's an aluminium hull, so an appropriate paint must be used. Current product is *International Trilux 33*, which would be the ideal choice for compatibility. Other brands are acceptable if their compatibility can be assured; the boat is 10x3.2 m, during the previous works a total of **check** l of antifouling have been applied
-* **epoxy primer repairs**: there are small chips where the epoxy primer is detached. This should be repaired before applying the new antifouling. The primer must be specific for aluminuim, applied appropriately. I acknowledge the fact that a total estimate cannot be done without knowing the number and extent of the damages
-[photo](photo/add-filename.jpg)
+* **antifouling**: it's an aluminium hull, so an appropriate paint must be used. Current product is *International Trilux 33*, which would be the ideal choice for compatibility. Other brands are acceptable if their compatibility can be assured; the boat is 10x3.2 m, during the previous works 6 l of antifouling have been used
+* **epoxy primer repairs**: there are small chips where the epoxy primer is detached. This should be repaired before applying the new antifouling. The primer must be specific for aluminuim, applied appropriately. I acknowledge the fact that a total estimate cannot be done without knowing the number and extent of the damages [photo](assets/photo/hull.jpg)
 
 ### Possible extensions
 
-* **cleanup of the hull and extension of the epoxy primer**: there is a significant algal growth above the currently paint waterline ([photo](photo/add-filename.jpg)). It can be evaluate whether it is worth the while to clean it up, and to apply primer and antifouling to the area, approximately **check** 20 cm high
+* **cleanup of the hull and extension of the epoxy primer**: there is a significant algal growth above the currently paint waterline (see photo above). It can be evaluate whether it is worth the while to clean it up, and to apply primer and antifouling to the area, approximately **check** 20 cm high
 
 ## Fridge replacement
 
@@ -28,37 +27,40 @@ photographs, approximate dimensions, product names, manufacturers and model numb
 
 ### Scope of work
 
-* Yanmar 3YM30AE engine ([photo](photo/add-filename.jpg)), installed on April 2024; current hours 280, presumed hours upon arrival in Okinawa approximately 310. Last service on DATE, XXX hours MATRICOLA
+* Yanmar 3YM30AE engine ([photo](assets/photo/yanmar.jpg)), installed on April 2024; current hours 280, presumed hours upon arrival in Okinawa approximately 310. Last service on DATE, XXX hours MATRICOLA
 * official Yanmar database record must be updated by the engineer in order to maintain the guarantee
 * the engine is running smoothly, nothing to be signaled; I will appreciate a general check anyway
 
-## Stainless steel pipe bending
+## Blacksmithing works
 
 ### Scope of work
 
-* I'd like to add an arch to my bimini current arch PHOTO, bent according to the current one 
-* approximate dimensions ADDDDD
-* I can remove the current arch to be used as a template, if useful
-* pipe diameter 22 mm
-* I have the fittings PHOTO
+* I'd like to add a stainless steel arch (yellow line in [photo](assets/photo/bimini-currrent.jpg))) to my bimini current arch, bent according to the current one 
+  * approximate dimensions width 220 cm h 65 cm
+  * this is an example of the desired result: [photo](assets/photo/bimini-final.jpg)
+  * I can remove the current arch to be used as a template, if useful
+  * pipe diameter 25 mm
+  * I have the fittings ([photo](assets/photo/bimini-fitting.jpg)), only the pipe is needed
+
+* 3 threaded holes should be drilled [here](assets/photo/tangon.jpg)
 
 ### Possible extensions
 
-* a part of the arch, a support for a buoy, and a stanchion are bent; I'd appreciate if they could be straightened back in the original form, but only if it's a simple and cheap work (without removing them from the boat)
-PHOTOS
+* a [part of the arch](assets/photo/arch.jpg), a [support for a buoy](assets/photo/buoy.jpg), and a [stanchion](assets/photo/stanchion.jpg) are bent; I'd appreciate if they could be straightened back in the original form, but only if it's a simple and cheap work (without removing them from the boat)
 
 ## Canvas work
 
 ### Scope of work
 
-* zip bimini
-* lazy bag DIMENSIONS
+* the bimini should be reinforced (some of the stitiches are loose) and a zipped pocket should be added to host the arch; this is the desired result: [photo](assets/photo/bimini-final.jpg)
+* some stitching is loose also on the sprayhood ([photo](assets/photo/sprayhood.jpg)) and should be reinforced
+* the lazy bag should be redone, length 325 heigth 50 ([photo](assets/photo/lazy-bag.jpg))
 
 ## Woodwork and painting
 
 ### Scope of work
 
-* vernice staccata. I can measure he total extent of the damaged parts and provide photos for each if useful
-* paglioli
-* stecche iroko cockpit?
-* WC seat?
+* in limited areas especially where the sun is hiting, the varnish (bicomponent) is degraded ([photo](assets/photo/varnish.jpg)) and it should be redone. I can measure he total extent of the damaged parts and provide more photos for each of the affected parts if useful
+* the flooring plywood is partly delaminated ([photo](assets/photo/plywood.jpg)), it should glued back
+* stecche iroko cockpit? the teak slats in the cockpit are worn out, and should be replaced. I know teak is difficult to find and unreasonably expensive, I have replaced a broken one with iroko, and the resul is satisfying to me. 
+* the [toilet seat](assets/photo/toilet.jpg) is chipping off. I'd like to have it redone from hardwood, if not too expensive (thickness 20 mm, 33x33 cm)
