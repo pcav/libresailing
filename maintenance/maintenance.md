@@ -35,7 +35,7 @@
 
 ### Scope of work
 
-* I'd like to add a stainless steel arch (yellow line in [photo](assets/photo/bimini-currrent.jpg)) to my bimini current arch, bent according to the current one 
+* I'd like to add a stainless steel arch (yellow line in [photo](assets/photo/bimini-current.jpg)) to my bimini current arch, bent according to the current one 
   * approximate dimensions: width 220 cm h 65 cm
   * this is an [example](assets/photo/bimini-final.jpg) of the desired result
   * I can remove the current arch to be used as a template, if useful
@@ -62,5 +62,5 @@
 
 * in limited areas especially where the sun is hitting, the varnish (bicomponent) is degraded ([photo](assets/photo/varnish.jpg)) and it should be redone. I can measure he total extent of the damaged parts and provide more photos for each of the affected parts if useful
 * the flooring plywood is partly delaminated ([photo](assets/photo/plywood.jpg)), it should glued back
-* the teak slats ( [starboard](assets/photo/slats-s.jpg) , [portboard](assets/photo/slats-p.jpg) ) in the cockpit are worn out, and should be replaced. I know teak is difficult to find and unreasonably expensive, I have replaced a broken one with iroko, and the result is satisfying to me. Sizes: all 46x11.5 mm; n=6 of 1995, 6 of 695, 6 of 857, 6 of 440 mm
+* the teak slates ([starboard](assets/photo/slate-s.jpg), [portboard](assets/photo/slate-p.jpg)) in the cockpit are worn out, and should be replaced. I know teak is difficult to find and unreasonably expensive, I have replaced a broken one with iroko, and the result is satisfying to me. Sizes: all 46x11.5 mm; n=6 of 1995, 6 of 695, 6 of 857, 6 of 440 mm
 * the [toilet seat](assets/photo/toilet.jpg) is chipping off. I'd like to have it redone from hardwood, if not too expensive (thickness 20 mm, 33x33 cm)
