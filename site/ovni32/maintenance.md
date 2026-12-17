@@ -9,17 +9,19 @@
 ### Scope of work
 
 * **antifouling**: it's an aluminium hull, so an appropriate paint must be used. Current product is *International Trilux 33*, which would be the ideal choice for compatibility. Other brands are acceptable if their compatibility can be assured; the boat is 10x3.2 m, during the previous works 6 l of antifouling have been used
-* **epoxy primer repairs**: there are small chips where the epoxy primer is detached. This should be repaired before applying the new antifouling. The primer must be specific for aluminium, and applied appropriately. I acknowledge the fact that a total estimate cannot be done without knowing the number and extent of the damages [photo](assets/photo/hull.jpg)
+* **epoxy primer repairs**: there are small chips where the epoxy primer is detached. This should be repaired before applying the new antifouling. The primer must be specific for aluminium, and applied appropriately. I acknowledge the fact that a total estimate cannot be done without knowing the number and extent of the damages 
+![photo](assets/photo/hull.jpg)
 
 ### Possible extensions
 
-* **cleanup of the hull and extension of the epoxy primer**: there is a significant algal growth above the currently paint waterline (see ![photo](assets/photo/hull.jpg) above). It can be evaluate whether it is worth the while to clean it up, and eventually to apply primer and antifouling to the area, approximately 20 cm high
+* **cleanup of the hull and extension of the epoxy primer**: there is a significant algal growth above the currently paint waterline (see photo above). It can be evaluate whether it is worth the while to clean it up, and eventually to apply primer and antifouling to the area, approximately 20 cm high
 
 ## Fridge replacement
 
 ### Scope of work
 
-* the current fridge compressor is a 12V Danfoss BD on a Waeco Coolmatic series 1000 ([photo](assets/photo/danfos.png)), non functional since November 2026
+* the current fridge compressor is a 12V Danfoss BD on a Waeco Coolmatic series 1000, non functional since November 2026
+![photo](assets/photo/danfos.png)
 * fridge capacity is approximately 45 l
 * I can provide photos of the current installation according to your requests if useful
 
@@ -27,7 +29,9 @@
 
 ### Scope of work
 
-* Yanmar [3YM30AE engine](assets/photo/yanmar.jpg), installed on April 2024; current hours 280, presumed hours upon arrival in Okinawa approximately 310. [Last service](assets/photo/250hoursmaintenancecertificate.jpg)
+* Yanmar 3YM30AE engine, installed on April 2024; current hours 280, presumed hours upon arrival in Okinawa approximately 310.
+![3YM30AE engine label](assets/photo/yanmar.jpg "Engine label")
+![Last service](assets/photo/250hoursmaintenancecertificate.jpg "Last service")
 * official Yanmar database record must be updated by the engineer in order to maintain the guarantee
 * the engine is running smoothly, nothing to be signaled; I will appreciate a general check anyway
 
@@ -35,14 +39,15 @@
 
 ### Scope of work
 
-* I'd like to add a stainless steel arch (yellow line in [photo](assets/photo/bimini-current.jpg)) to my bimini current arch, bent according to the current one 
+* I'd like to add a stainless steel arch (yellow line in [photo](assets/photo/bimini-current.jpg)) to my bimini current arch, bent according to the current one
   * approximate dimensions: width 220 cm h 65 cm
   * this is an [example](assets/photo/bimini-final.jpg) of the desired result
   * I can remove the current arch to be used as a template, if useful
   * pipe diameter 25 mm
   * I have the fittings ([photo](assets/photo/bimini-fitting.jpg)), only the pipe is needed
 
-* 4 threaded holes should be drilled [here](assets/photo/pole.jpg)
+* 4 threaded holes should be drilled here:
+![here](assets/photo/pole.jpg)
 
 ### Possible extensions
 
