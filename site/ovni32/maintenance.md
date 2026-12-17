@@ -13,7 +13,7 @@
 
 ### Possible extensions
 
-* **cleanup of the hull and extension of the epoxy primer**: there is a significant algal growth above the currently paint waterline (see [photo](assets/photo/hull.jpg) above). It can be evaluate whether it is worth the while to clean it up, and eventually to apply primer and antifouling to the area, approximately 20 cm high
+* **cleanup of the hull and extension of the epoxy primer**: there is a significant algal growth above the currently paint waterline (see ![photo](assets/photo/hull.jpg) above). It can be evaluate whether it is worth the while to clean it up, and eventually to apply primer and antifouling to the area, approximately 20 cm high
 
 ## Fridge replacement
 
